@@ -28,6 +28,10 @@ enableEmoji = true
     name = 'About'
     pageRef = '/pages/about'
     weight = 30
+  [[menus.main]]
+    name = 'Resume'
+    pageRef = '/pages/resume'
+    weight = 40
 
 [params]
   sitename = 'dwn'
