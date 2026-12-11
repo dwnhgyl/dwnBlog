@@ -51,6 +51,14 @@ enableEmoji = true
     avatar = 'avatar.jpg' # optional: place a square image at assets/avatar.jpg
 
   [[params.socialIcons]]
+    name = 'linkedin'
+    url = 'https://www.linkedin.com/in/dnahogyil/'
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/dwnhgyl'
+
+  [[params.socialIcons]]
     name = 'rss'
     url = 'https://dwnhgyl.github.io/dwnBlog/index.xml'
 
