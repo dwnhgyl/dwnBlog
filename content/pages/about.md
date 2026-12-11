@@ -22,7 +22,7 @@ The full story is on my [resume](/dwnBlog/resume/).
 
 ## Away from the keyboard
 
-My best friend is Moby, 80 pounds of American Pit Bull Terrier and Great Pyrenees. If I'm not at my desk, there's a good chance I'm on a disc golf course or around a table with friends playing board games. Both scratch the same itch as my job: reading the situation, picking a line and adjusting when it doesn't go to plan.
+My best friend is Moby, an 80-pound American Pit Bull Terrier and Great Pyrenees mix. If I'm not at my desk, there's a good chance I'm on a disc golf course or around a table with friends playing board games. Both scratch the same itch as my job: reading the situation, picking a line and adjusting when it doesn't go to plan.
 
 I live in northeastern Pennsylvania.
 
