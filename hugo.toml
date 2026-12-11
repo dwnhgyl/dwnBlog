@@ -53,3 +53,10 @@ enableEmoji = true
   [[params.socialIcons]]
     name = 'rss'
     url = 'https://dwnhgyl.github.io/dwnBlog/index.xml'
+
+  # Comments via giscus (GitHub Discussions). Commenters sign in with GitHub.
+  [params.giscus]
+    repo = 'dwnhgyl/dwnBlog'
+    repoId = 'R_kgDOWPsfzQ'
+    category = 'Announcements'
+    categoryId = 'DIC_kwDOWPsfzc4DNPUu'
