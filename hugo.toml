@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/' # TODO: set to your real domain before deploying
+baseURL = 'https://dwnhgyl.github.io/dwnBlog/'
 title = 'dwn - notes and thoughts'
 locale = 'en-gb'
 defaultContentLanguage = 'en'
@@ -48,4 +48,4 @@ enableEmoji = true
 
   [[params.socialIcons]]
     name = 'rss'
-    url = '/index.xml'
+    url = 'https://dwnhgyl.github.io/dwnBlog/index.xml'
