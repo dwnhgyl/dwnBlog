@@ -25,10 +25,6 @@ enableEmoji = true
     pageRef = '/posts'
     weight = 20
   [[menus.main]]
-    name = 'About'
-    pageRef = '/pages/about'
-    weight = 30
-  [[menus.main]]
     name = 'Resume'
     pageRef = '/pages/resume'
     weight = 40

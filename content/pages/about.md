@@ -2,6 +2,7 @@
 title = 'About'
 url = '/about/'
 exclude_from_rss = true
+draft = true # set to false (and re-add the About menu entry in hugo.toml) to publish
 +++
 
 Hi, I'm Douglas Nahogyil.
