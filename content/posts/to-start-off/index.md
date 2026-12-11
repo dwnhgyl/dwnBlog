@@ -2,6 +2,7 @@
 date = '2026-12-11T13:04:00-05:00'
 draft = false
 title = 'To start off..'
+aliases = ['/posts/first_post/my-first-post/']
 +++
 
 Good afternoon,
