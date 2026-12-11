@@ -31,7 +31,7 @@ enableEmoji = true
 
 [params]
   sitename = 'Douglas Nahogyil'
-  description = "Having AI code is one thing, having AI write is another. A human persons blog on experience and how he deals with it."
+  description = "Having AI code is one thing, having AI write is another. A human persons' blog on experience and how he deals with it."
   defaultColor = 'auto' # light, dark or auto (follows the visitor's system setting)
   mainSections = ['posts']
   toc = true
@@ -43,7 +43,7 @@ enableEmoji = true
   [params.author]
     name = 'Douglas Nahogyil'
     intro = 'Douglas Nahogyil'
-    description = 'Having AI code is one thing, having AI write is another. A human persons blog on experience and how he deals with it.'
+    description = "Having AI code is one thing, having AI write is another. A human persons' blog on experience and how he deals with it."
     avatar = 'avatar.jpg' # optional: place a square image at assets/avatar.jpg
 
   [[params.socialIcons]]
