@@ -1,0 +1,51 @@
+baseURL = 'https://example.org/' # TODO: set to your real domain before deploying
+title = 'dwn - notes and thoughts'
+locale = 'en-gb'
+defaultContentLanguage = 'en'
+theme = 'hugo-blog-awesome'
+enableEmoji = true
+
+[markup]
+  [markup.highlight]
+    noClasses = false # use the theme's code-highlight CSS
+  [markup.goldmark.renderer]
+    unsafe = true # allow raw HTML in Markdown
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = false
+
+[menus]
+  [[menus.main]]
+    name = 'Home'
+    pageRef = '/'
+    weight = 10
+  [[menus.main]]
+    name = 'Posts'
+    pageRef = '/posts'
+    weight = 20
+  [[menus.main]]
+    name = 'About'
+    pageRef = '/pages/about'
+    weight = 30
+
+[params]
+  sitename = 'dwn'
+  description = 'Notes and thoughts'
+  defaultColor = 'auto' # light, dark or auto (follows the visitor's system setting)
+  mainSections = ['posts']
+  toc = true
+  tocOpen = false
+  goToTop = true
+  dateFormat = '2 Jan 2006'
+  rssFeedDescription = 'summary' # summary or full
+
+  [params.author]
+    name = 'dwn'
+    intro = 'dwn - notes and thoughts'
+    description = 'Notes and thoughts.'
+    avatar = 'avatar.jpg' # optional: place a square image at assets/avatar.jpg
+
+  [[params.socialIcons]]
+    name = 'rss'
+    url = '/index.xml'
