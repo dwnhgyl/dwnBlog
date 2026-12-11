@@ -1,6 +1,6 @@
 baseURL = 'https://dwnhgyl.github.io/dwnBlog/'
-title = 'dwn - notes and thoughts'
-locale = 'en-gb'
+title = 'Douglas Nahogyil'
+locale = 'en-us'
 defaultContentLanguage = 'en'
 theme = 'hugo-blog-awesome'
 enableEmoji = true
@@ -34,8 +34,8 @@ enableEmoji = true
     weight = 40
 
 [params]
-  sitename = 'dwn'
-  description = 'Notes and thoughts'
+  sitename = 'Douglas Nahogyil'
+  description = "An engineering lead's public journal: building, failing and learning in public."
   defaultColor = 'auto' # light, dark or auto (follows the visitor's system setting)
   mainSections = ['posts']
   toc = true
@@ -45,9 +45,9 @@ enableEmoji = true
   rssFeedDescription = 'summary' # summary or full
 
   [params.author]
-    name = 'dwn'
-    intro = 'dwn - notes and thoughts'
-    description = 'Notes and thoughts.'
+    name = 'Douglas Nahogyil'
+    intro = 'Douglas Nahogyil'
+    description = 'Engineering lead and backend engineer. A public journal on building, failing and learning.'
     avatar = 'avatar.jpg' # optional: place a square image at assets/avatar.jpg
 
   [[params.socialIcons]]
